@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest>=8.0
+ortools>=9.10  # nur Gegenprobe in tests/ und tools/ (CP-SAT als zweiter Beweis des Optimums); die App braucht es nicht
